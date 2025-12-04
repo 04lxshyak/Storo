@@ -1,0 +1,79 @@
+# -----------------------------
+# Java & Spring Boot
+# -----------------------------
+target/
+bin/
+out/
+
+# Maven
+.mvn/
+!.mvn/wrapper/maven-wrapper.jar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+gradle-app.setting
+*.gradle.kts
+
+# Logs
+*.log
+logs/
+
+# Spring Boot specific
+application.properties
+application.yml
+application-dev.properties
+application-test.properties
+application-prod.properties
+*.env
+
+# Local environment configs
+.env
+*.local
+*.secret
+
+# JVM
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.project
+.classpath
+.settings/
+spring-shell.log
+
+# VS Code
+.vscode/
+
+# Backup & temp files
+*.swp
+*.swo
+*~
+*.tmp
+
+# Coverage / test reports
+coverage/
+test-output/
+*.ec
+jacoco.exec
+
+# Cache
+.cache/
